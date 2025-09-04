@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:50037",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\vishva\\Desktop\\WorkZone\\Backend\\Workzoneapk\\Workzoneapk.Server\\..\\workzoneapk.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

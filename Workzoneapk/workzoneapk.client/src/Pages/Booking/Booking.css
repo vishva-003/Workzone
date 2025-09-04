@@ -1,0 +1,15 @@
+.table_body {
+    margin: 20px;
+    align-content:center;
+    align-items:center;
+    text-align:center;
+    justify-content:center;
+    display:flex;
+}
+
+.table_body th{
+ background-color:blue;
+ color:white;
+ height:30px;
+}
+

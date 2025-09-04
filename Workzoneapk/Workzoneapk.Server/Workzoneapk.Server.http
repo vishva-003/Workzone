@@ -1,0 +1,6 @@
+@Workzoneapk.Server_HostAddress = http://localhost:7182
+
+GET {{Workzoneapk.Server_HostAddress}}/Home/
+Accept: application/json
+
+###

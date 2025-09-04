@@ -1,0 +1,68 @@
+.build{
+    width: 100%;
+    height: 300px;
+    background-color:yellowgreen;
+    align-items: center;
+    align-content: center;
+    justify-content:center ;
+    justify-items: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    background-image: url('../../assets/building.png');
+    background-position: center;
+}
+.build a{
+
+    text-decoration: none;
+     font-family: "Playwrite BE VLG", cursive;
+     font-size: 40px;
+     font-weight: 900;
+     color: white;
+}
+
+.Web{
+    width: 100%;
+    height: 300px;
+    background-color:yellowgreen;
+    align-items: center;
+    align-content: center;
+    justify-content:center ;
+    justify-items: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    background-image: url('../../assets/Webdeveloper.png');
+    background-position: center;
+}
+.Web a{
+
+    text-decoration: none;
+     font-family: "Playwrite BE VLG", cursive;
+     font-size: 40px;
+     font-weight: 900;
+     color: white;
+}
+
+.Land{
+    width: 100%;
+    height: 300px;
+    background-color:yellowgreen;
+    align-items: center;
+    align-content: center;
+    justify-content:center ;
+    justify-items: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    background-image: url('../../assets/Landscape.png');
+    background-position: center;
+}
+.Land a{
+
+    text-decoration: none;
+     font-family: "Playwrite BE VLG", cursive;
+     font-size: 40px;
+     font-weight: 900;
+     color: white;
+}

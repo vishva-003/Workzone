@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@wristband/react-client-auth": "^1.1.0",
+    "axios": "^1.11.0",
+    "node-localstorage": "^3.0.5",
+    "react-router-dom": "^7.7.1",
+    "react-session-api": "^1.1.0"
+  }
+}

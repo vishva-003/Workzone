@@ -1,0 +1,107 @@
+
+.sign_backimg{
+ position:relative;
+ width: 100%;
+height: 715px;
+justify-content: center;
+justify-items: center;
+align-items: center;
+align-content: center;
+background-image: url('../../Component/assets/bglog.jpg');
+background-size: cover;
+ 
+
+}
+ .image img{
+width: 100%;
+position: absolute;
+display: flex;
+height: 100%;
+
+} 
+.login-container {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 450px;
+  border-color: white;
+  
+}
+    .login-container h2 {
+        color: white;
+        font-size: 25px;
+        margin: 8px;
+    }
+
+.profile-icon img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+
+}
+
+.profile-icon h2 {
+  color: white;
+  font-size: 40px;
+}
+
+.input-group {
+  margin: 15px 0;
+}
+
+.input-group label {
+  display: block;
+  color: #fbf9f9;
+  margin-bottom: 5px;
+  font-size: 20px;
+  
+}
+
+.input-group label img {
+  width: 16px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.input-group input {
+  width: 80%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn button {
+  background: #07010b;
+  color: #eeeded;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.btn button:hover {
+  background: #4a148c;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 20px;
+  color: white;
+}
+.options a{
+  color: white;
+  text-decoration: none;
+}
+.para{
+  font-size: 20px;
+  color: white;
+}
+
